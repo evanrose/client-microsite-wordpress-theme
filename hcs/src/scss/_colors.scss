@@ -1,0 +1,60 @@
+$red: #d31245;
+$blue: #005596;
+$gray: #eee;
+
+.red-text,
+a.red-text {
+  color: $red !important;
+}
+
+.btn-red,
+.btn-red:hover {
+  color: white;
+  border-color: $red;
+  background-color: $red;
+}
+
+.hr-red {
+  color: $red;
+  background: $red;
+}
+
+.gray-background {
+  background-color: $gray;
+}
+
+.white-background {
+  background-color: #fff;
+}
+
+.red-background {
+  background-color: $red;
+}
+.blue-background {
+  background-color: $blue;
+}
+
+.blue-text {
+  color: $blue;
+}
+
+.btn-blue,
+.btn-blue:hover {
+  color: white;
+  border-color: $blue;
+  background-color: $blue;
+}
+
+.hr-blue {
+  color: $blue;
+  background: $blue;
+}
+
+.hr-gray {
+  color: $gray;
+  background: $gray;
+}
+
+.white-text {
+  color: #fff;
+}

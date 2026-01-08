@@ -1,0 +1,44 @@
+.acf-map,
+.acf-map-alt {
+  width: 100%;
+  height: 500px;
+}
+.acf-map img {
+  max-width: inherit !important;
+}
+.map-container {
+  .tab-link {
+    cursor: pointer;
+  }
+  .map-border-bottom {
+    border-bottom-width: 4px;
+    border-bottom-style: solid;
+    &-red {
+      border-color: $red;
+    }
+    &-blue {
+      border-color: $blue;
+    }
+  }
+  .map-div {
+    height: 500px;
+    position: relative;
+    .acf-map,
+    .acf-map-alt {
+      position: absolute;
+      top: 0;
+      left: -10000px;
+    }
+  }
+  .agents-div {
+    .agents {
+      display: none;
+      &:hover {
+        cursor: pointer;
+      }
+      &.top {
+        display: block;
+      }
+    }
+  }
+}

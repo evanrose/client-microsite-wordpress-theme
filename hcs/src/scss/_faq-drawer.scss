@@ -1,0 +1,70 @@
+.faq-drawer {
+  border-left: 1px solid #c3c3c3;
+  border-right: 1px solid #c3c3c3;
+  &:last-child {
+    //border-bottom: 1px solid #c3c3c3;
+  }
+  &__content .row:last-child {
+    border-bottom: none !important;
+  }
+
+  &__content-wrapper {
+    border-bottom: 1px solid #c3c3c3;
+    font-size: 1.25em;
+    line-height: 1.4em;
+    max-height: 0px;
+    overflow: hidden;
+    transition: 0.25s ease-in-out;
+  }
+
+  &__title {
+    border-top: #c3c3c3 1px solid;
+    border-bottom: #c3c3c3 1px solid;
+    background-color: #f7f7f7;
+    cursor: pointer;
+    display: block;
+    font-size: 1.5rem;
+    font-weight: 700;
+    position: relative;
+    transition: all 0.25s ease-out;
+    line-height: 1;
+  }
+
+  &__title::after {
+    border-style: solid;
+    border-width: 3px 3px 0 0;
+    content: " ";
+    display: inline-block;
+    float: right;
+    height: 13px;
+    width: 13px;
+    //left: -5;
+    position: relative;
+    right: 5px;
+    top: 2.5px;
+    transform: rotate(135deg);
+    transition: 0.35s ease-in-out;
+    vertical-align: top;
+  }
+
+  /* OPTIONAL HOVER STATE */
+  &__title:hover {
+    color: #4e4b52;
+  }
+
+  &__trigger:checked + &__title + &__content-wrapper {
+    max-height: 1000px;
+  }
+
+  &__trigger:checked + &__title::after {
+    transform: rotate(-45deg);
+    transition: 0.25s ease-in-out;
+  }
+
+  input[type="checkbox"] {
+    display: none;
+  }
+  .description {
+    font-size: 1rem;
+  }
+}

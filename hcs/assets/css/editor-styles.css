@@ -1,0 +1,53 @@
+.red-text,
+a.red-text {
+  color: #d31245 !important;
+}
+
+.btn-red,
+.btn-red:hover {
+  color: white;
+  border-color: #d31245;
+  background-color: #d31245;
+}
+
+.hr-red {
+  color: #d31245;
+  background: #d31245;
+}
+
+.gray-background {
+  background-color: #eee;
+}
+
+.white-background {
+  background-color: #fff;
+}
+
+.red-background {
+  background-color: #d31245;
+}
+
+.blue-background {
+  background-color: #005596;
+}
+
+.blue-text {
+  color: #005596;
+}
+
+.btn-blue,
+.btn-blue:hover {
+  color: white;
+  border-color: #005596;
+  background-color: #005596;
+}
+
+.hr-blue {
+  color: #005596;
+  background: #005596;
+}
+
+.hr-gray {
+  color: #eee;
+  background: #eee;
+}
